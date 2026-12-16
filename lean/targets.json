@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-223516-5049-AdjacentPrimeGapProductOverLargestGapSquaredTendsToZero",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "343f36fa03bfd2d6c39b3042246f98dbbca915b600f40f8a0a50ac9a690f6fc3",
+      "source": {
+        "revision": "ecaf3b13415ecda2e677d423e69aa83280063c2b",
+        "path": "README.md",
+        "sha256": "fd06f541625d7ad882d745624e95b7933fa357cdc469238c85fc61a124b9e80f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems entry 1137, main question, indexed as [Va99], item 1.2, Some of Paul’s favorite problems, Budapest, July 1999.",
+        "prior_credit": "The Erdős Problems entry attributes the question to Paul Erdős through the 1999 conference booklet. T. F. Bloom’s entry supplies the available transcription. The Formal Conjectures authors recorded a Lean statement of the limit."
+      },
+      "reading": {
+        "en": {
+          "statement": "Using the same cutoff for both maxima, does the following limit hold?\n\n$$\n\\frac{\\max_{0\\le n<x} d_n d_{n-1}}{\\bigl(\\max_{0\\le n<x} d_n\\bigr)^2}\\longrightarrow 0 \\qquad (x\\to\\infty).\n$$",
+          "title": "Does the largest product of adjacent prime gaps become negligible compared to the square of the largest prime gap?",
+          "value": "The proposition asks whether the largest product of two successive prime gaps grows more slowly than the square of the largest single gap measured over the same prefix of the prime sequence."
+        },
+        "zh": {
+          "statement": "两个最大值使用同一个截断指标。下列极限是否成立？\n\n$$\n\\frac{\\max_{0\\le n<x} d_n d_{n-1}}{\\bigl(\\max_{0\\le n<x} d_n\\bigr)^2}\\longrightarrow 0 \\qquad (x\\to\\infty).\n$$",
+          "title": "相邻素数间隔的最大乘积除以最大单个间隔的平方，是否趋于零？",
+          "value": "该命题明确了两个极值共用的素数序列截断范围，询问相邻间隔的最大乘积是否比同一范围内最大单个间隔的平方增长得更慢。"
+        }
+      }
+    }
+  }
 }
